@@ -5,7 +5,7 @@ CV format lokal, email/surat lamaran formal, platform lokal (JobStreet, Glints, 
 MagangHub), jawaban form khas Indonesia, negosiasi gaji IDR (UMR/UMK/THR/BPJS), dan
 persiapan interview.
 
-Bekerja dengan agent apa pun yang membaca folder `skills/` — Claude Code, AutoClaw,
+Bekerja dengan agent apa pun yang membaca folder `skills/` — Claude Code,
 Cursor, Windsurf, Codex, Gemini CLI, dan lainnya (format SKILL.md standar).
 
 ## Kenapa edisi Indonesia?
@@ -44,7 +44,7 @@ npx skills add <username-anda>/job-application-indonesia -y
 # manual: salin folder skill ke lokasi skills agent Anda
 # contoh Claude Code:
 cp -r job-application-indonesia ~/.claude/skills/
-# contoh AutoClaw / agent lain:
+# contoh agent lain:
 cp -r job-application-indonesia .agents/skills/
 ```
 
