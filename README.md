@@ -39,7 +39,7 @@ Satu file `SKILL.md` berisi 10 bagian:
 
 ```bash
 # via npx skills (direkomendasikan)
-npx skills add <username-anda>/job-application-indonesia -y
+npx skills add habibafrido/job-application-indonesia -y
 
 # manual: salin folder skill ke lokasi skills agent Anda
 # contoh Claude Code:
